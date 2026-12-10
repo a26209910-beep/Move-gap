@@ -1,0 +1,77 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "amir.cheatmenu",
+	"name": "My Cheat Menu",
+	"version": "v0.1.0",
+	"developer": "yourname",
+	"description": "Personal practice menu: Noclip and Autoclicker",
+	"settings": {
+		"noclip": {
+			"type": "bool",
+			"name": "Noclip",
+			"default": false
+		},
+		"autoclicker-p1": {
+			"type": "bool",
+			"name": "Autoclicker P1",
+			"default": false
+		},
+		"autoclicker-p2": {
+			"type": "bool",
+			"name": "Autoclicker P2",
+			"default": false
+		},
+		"click-hold-frames": {
+			"type": "int",
+			"name": "Hold frames",
+			"default": 2,
+			"min": 1,
+			"max": 60
+		},
+		"click-release-frames": {
+			"type": "int",
+			"name": "Release frames",
+			"default": 2,
+			"min": 1,
+			"max": 60
+		},
+		"wave-gap-spam": {
+			"type": "bool",
+			"name": "Moving Wave Gap Spam",
+			"default": false
+		},
+		"wave-target-mode": {
+			"type": "string",
+			"name": "Wave target",
+			"default": "Gap center",
+			"one-of": ["Gap center", "Fixed height"]
+		},
+		"wave-fixed-y": {
+			"type": "float",
+			"name": "Fixed height (Y)",
+			"default": 150.0,
+			"min": 0.0,
+			"max": 3000.0
+		},
+		"wave-gain": {
+			"type": "float",
+			"name": "Correction strength",
+			"default": 0.02,
+			"min": 0.001,
+			"max": 0.5
+		},
+		"wave-lookahead": {
+			"type": "float",
+			"name": "Gap lookahead (units)",
+			"default": 90.0,
+			"min": 10.0,
+			"max": 400.0
+		}
+	}
+} 
